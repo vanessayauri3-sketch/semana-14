@@ -1,0 +1,25 @@
+body {
+    padding-top: 80px;
+}
+
+.carrusel-img {
+    height: 550px;
+    object-fit: cover;
+    filter: brightness(65%);
+}
+
+.titulo-slide {
+    font-size: 4rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.subtitulo-slide {
+    font-size: 2rem;
+    margin-top: -20px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 22px;
+}
